@@ -146,16 +146,6 @@ pytest
 
 ---
 
-## Deployment
-
-- **Backend (Render / Railway):**
-  - Root Directory: `backend`
-  - Build Command: `pip install -r requirements.txt`
-  - Start Command: `uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1`
-  - Environment Variables: `PYTHON_VERSION=3.11.9`, `GOOGLE_API_KEY`, `GEMINI_MODEL=gemini-3.5-flash-lite`, `JOB_SEARCH_PROVIDER=tavily`, `TAVILY_API_KEY`, and `FRONTEND_ORIGIN=<your-vercel-url>`
-- **Frontend (Vercel):**
-  - Root Directory: `frontend`
-  - Environment Variable: `NEXT_PUBLIC_API_URL=<your-render-url>`
 
 ```
 
